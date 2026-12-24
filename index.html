@@ -26,7 +26,9 @@
           <div class="col-12 col-md-3 text-md-end">
             <a href="#cart" class="btn btn-outline-secondary">
               Giỏ hàng
-              <span class="badge rounded-pill text-bg-warning"></span>
+              <span id="cart-count" class="badge rounded-pill text-bg-warning"
+                >0</span
+              >
             </a>
           </div>
         </div>
@@ -58,13 +60,9 @@
                   <h5 class="card-title">Cà phê sữa đá</h5>
                   <p class="card-text">Đậm đà thơm ngon, đúng vị Việt</p>
                   <p class="fw-bold">35.000 đ</p>
-                  <a
-                    href="#cart"
-                    class="btn hero-btn btn-outline-secondary w-100"
-                  >
+                  <button type="button" class="btn hero-btn add-btn w-100">
                     + Thêm vào giỏ
-                    <span class="badge rounded-pill text-bg-warning"></span>
-                  </a>
+                  </button>
                 </div>
               </div>
             </div>
@@ -75,13 +73,9 @@
                   <h5 class="card-title">Matcha Latte</h5>
                   <p class="card-text">Vị trà xanh thanh mát, béo nhẹ</p>
                   <p class="fw-bold">55.000 đ</p>
-                  <a
-                    href="#cart"
-                    class="btn hero-btn btn-outline-secondary w-100"
-                  >
+                  <button type="button" class="btn hero-btn add-btn w-100">
                     + Thêm vào giỏ
-                    <span class="badge rounded-pill text-bg-warning"></span>
-                  </a>
+                  </button>
                 </div>
               </div>
             </div>
@@ -92,13 +86,9 @@
                   <h5 class="card-title">Bánh tiramisu</h5>
                   <p class="card-text">Mềm mịn, hương vị ý đặc trưng.</p>
                   <p class="fw-bold">65.000 đ</p>
-                  <a
-                    href="#cart"
-                    class="btn hero-btn btn-outline-secondary w-100"
-                  >
+                  <button type="button" class="btn hero-btn add-btn w-100">
                     + Thêm vào giỏ
-                    <span class="badge rounded-pill text-bg-warning"></span>
-                  </a>
+                  </button>
                 </div>
               </div>
             </div>
@@ -131,6 +121,7 @@
                   class="d-flex flex-wrap gap-2 justify-content-between align-items-center mt-1"
                 >
                   <button
+                    id="clear-cart"
                     type="button"
                     class="btn btn-sm btn-outline-secondary"
                   >
@@ -175,7 +166,6 @@
                   pattern="[0-9]{10}"
                   required
                 />
-
                 <button type="submit" class="btn hero-btn">Đặt hàng</button>
               </form>
             </section>
