@@ -1,0 +1,14 @@
+footer {
+  background-color: rgb(110, 53, 5);
+}
+footer#contact a {
+  color: white;
+  text-decoration: none;
+}
+footer {
+  color: white;
+}
+.btn-outline-secondary {
+  background-color: rgb(85, 67, 44);
+  text-decoration: aliceblue;
+}
